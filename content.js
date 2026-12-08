@@ -38,31 +38,31 @@ var CONTENT = {
       before: "Subjects ",
       phrase: "forced the patrol car off the road",
       after: ".",
-      note: "That part is true. Then they went back so Felipe could throw a bottle at him."
+      note: "That part is true. And then they went back, so Felipe could throw a bottle at him. I can't make that one sound like anything but what it was."
     },
     { // p. 83
       before: "Officer ",
       phrase: "pursued subjects onto the reservation",
       after: ".",
-      note: "They slowed down so he would see which road they took."
+      note: "They slowed down on purpose so he would see which road they took. He didn't chase them home. ~~They~~ Felipe brought him."
     },
     { // p. 84
       before: "Subjects ",
       phrase: "lay in wait with a rifle",
       after: ".",
-      note: "Antonio asked if they were only going to scare him. Felipe said he was going to shoot him. He couldn't tell me why."
+      note: "Antonio asked if they were only going to scare him. Felipe said no, he was going to shoot him. He couldn't tell me why. ~~Maybe~~ I have been trying to answer that for him ever since."
     },
     { // pp. 85-86
       before: "Officer ",
       phrase: "sustained multiple gunshot wounds",
       after: ".",
-      note: "Baca held up his hand and called him \"compadre.\" They kept shooting."
+      note: "Baca held up his hand and called him \"compadre.\" They kept shooting. That is the word I can't ~~forget~~ get rid of. Compadre."
     },
     { // p. 79
       before: "Witness statements: ",
       phrase: "none on file",
       after: ".",
-      note: "I wasn't there. I was twelve and he told me. I only have his side."
+      note: "I wasn't there. I was twelve, and he told me. I only have his side. So I wrote it down. ~~It's not~~ It isn't proof. It's what I have."
     }
   ],
 
