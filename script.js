@@ -31,11 +31,25 @@
   var finalLine = document.getElementById("final-line");
   var turn = document.getElementById("turn");
   finalLine.textContent = CONTENT.finalLine;
+  var statement = document.getElementById("statement");
+
+  var st = CONTENT.statement;
+  writeHand(document.getElementById("st-name"), st.name);
+  writeHand(document.getElementById("st-relation"), st.relation);
+  writeHand(document.getElementById("st-present"), st.present);
+  writeHand(document.getElementById("st-date"), st.date);
+  writeHand(document.getElementById("st-sign"), st.sign);
+  st.body.forEach(function (text) {
+    var p = document.createElement("p");
+    writeHand(p, text);
+    document.getElementById("st-body").appendChild(p);
+  });
 
   function update() {
     var opened = list.querySelectorAll('.phrase[aria-expanded="true"]').length;
     counter.textContent = opened + " of " + total + " notes";
     if (opened === total) {
+      statement.hidden = false;
       finalLine.hidden = false;
       turn.hidden = false;
     }

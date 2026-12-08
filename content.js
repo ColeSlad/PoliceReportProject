@@ -66,6 +66,22 @@ var CONTENT = {
     }
   ],
 
+  // The witness statement the narrator fills in by hand once every note is open.
+  // ~~words~~ show as crossed out. Each item in body is one paragraph.
+  statement: {
+    "name": "~~[name]~~ the boy he told",
+    "relation": "Friend. I was twelve.",
+    "present": "No.",
+    "date": "Years later",
+    "body": [
+      "Felipe told me all of it, so this is his side, and I know that.",
+      "He was a Marine and they threw him out of a bar anyway. Baca had locked him up before, and he got beaten in there. Baca ran them out of town for looking at movie posters.",
+      "Then Felipe ran him off the road, threw a bottle at him, led him onto the reservation, and shot him, and kept shooting after Baca called him compadre.",
+      "Both halves are true. The report only ~~wanted~~ kept the second one. I am putting the first one in the file ~~too~~ next to it."
+    ],
+    "sign": "~~F~~ his friend"
+  },
+
   // Appears across the CLOSED stamp once every note is open. (p. 86)
   finalLine: "My parents told me to forget it. I still pray for him.",
 
