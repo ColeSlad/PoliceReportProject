@@ -1,10 +1,12 @@
 (function () {
   var cover = document.getElementById("cover");
   var report = document.getElementById("report");
+  var outside = document.getElementById("outside");
 
   function show(section, focusId) {
     cover.hidden = true;
     report.hidden = true;
+    outside.hidden = true;
     section.hidden = false;
     window.scrollTo(0, 0);
     document.getElementById(focusId).focus();
@@ -13,10 +15,17 @@
   var list = document.getElementById("lines");
   var counter = document.getElementById("counter");
   var total = CONTENT.lines.length;
+  var finalLine = document.getElementById("final-line");
+  var turn = document.getElementById("turn");
+  finalLine.textContent = CONTENT.finalLine;
 
   function update() {
     var opened = list.querySelectorAll('.phrase[aria-expanded="true"]').length;
     counter.textContent = opened + " of " + total + " notes";
+    if (opened === total) {
+      finalLine.hidden = false;
+      turn.hidden = false;
+    }
   }
 
   CONTENT.lines.forEach(function (line, i) {
@@ -59,5 +68,10 @@
 
   document.getElementById("open-file").addEventListener("click", function () {
     show(report, "report-title");
+  });
+
+  document.getElementById("turn-page").addEventListener("click", function (e) {
+    e.preventDefault();
+    show(outside, "outside-title");
   });
 })();
