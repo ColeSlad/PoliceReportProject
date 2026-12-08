@@ -181,3 +181,9 @@ p { margin: 0 0 1em; }
   padding-left: 10px;
   transform: rotate(-1deg);
 }
+
+.counter {
+  text-align: right;
+  font-size: 0.85rem;
+  margin: -8px 0 8px;
+}

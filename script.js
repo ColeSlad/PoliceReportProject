@@ -11,6 +11,13 @@
   }
 
   var list = document.getElementById("lines");
+  var counter = document.getElementById("counter");
+  var total = CONTENT.lines.length;
+
+  function update() {
+    var opened = list.querySelectorAll('.phrase[aria-expanded="true"]').length;
+    counter.textContent = opened + " of " + total + " notes";
+  }
 
   CONTENT.lines.forEach(function (line, i) {
     var li = document.createElement("li");
@@ -42,10 +49,13 @@
       var open = phrase.getAttribute("aria-expanded") === "true";
       phrase.setAttribute("aria-expanded", open ? "false" : "true");
       note.hidden = open;
+      update();
     });
 
     list.appendChild(li);
   });
+
+  update();
 
   document.getElementById("open-file").addEventListener("click", function () {
     show(report, "report-title");
