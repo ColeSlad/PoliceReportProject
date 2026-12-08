@@ -304,3 +304,10 @@ a:focus-visible {
   text-decoration-color: #1f2f6b;
   text-decoration-thickness: 2px;
 }
+
+/* crossed-out handwriting */
+.note s,
+.statement s {
+  text-decoration-thickness: 2px;
+  opacity: 0.75;
+}

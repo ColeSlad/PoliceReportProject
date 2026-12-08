@@ -12,6 +12,19 @@
     document.getElementById(focusId).focus();
   }
 
+  // Fill an element with text, turning ~~words~~ into crossed-out words.
+  function writeHand(el, text) {
+    text.split(/~~(.+?)~~/).forEach(function (part, i) {
+      if (i % 2 === 1) {
+        var s = document.createElement("s");
+        s.textContent = part;
+        el.appendChild(s);
+      } else {
+        el.appendChild(document.createTextNode(part));
+      }
+    });
+  }
+
   var list = document.getElementById("lines");
   var counter = document.getElementById("counter");
   var total = CONTENT.lines.length;
@@ -56,7 +69,7 @@
     var note = document.createElement("p");
     note.className = "note";
     note.id = "note-" + i;
-    note.textContent = line.note;
+    writeHand(note, line.note);
     note.hidden = true;
     li.appendChild(note);
 
