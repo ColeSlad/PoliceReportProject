@@ -41,6 +41,23 @@
   <p class="counter" id="counter" aria-live="polite"></p>
   <ol id="lines" class="lines"></ol>
 
+  <div class="statement" id="statement" hidden>
+    <h2 class="section-head">Witness Statement</h2>
+    <table class="fields">
+      <tr>
+        <td><span class="label">Name of witness</span><span class="value hand" id="st-name"></span></td>
+        <td><span class="label">Relationship to subject</span><span class="value hand" id="st-relation"></span></td>
+      </tr>
+      <tr>
+        <td><span class="label">Present at incident</span><span class="value hand" id="st-present"></span></td>
+        <td><span class="label">Date</span><span class="value hand" id="st-date"></span></td>
+      </tr>
+    </table>
+    <span class="label">Statement</span>
+    <div class="statement-body hand" id="st-body"></div>
+    <p class="signature"><span class="label">Signature</span><span class="hand" id="st-sign"></span></p>
+  </div>
+
   <div class="disposition">
     <h2 class="section-head">Disposition</h2>
     <div class="stamp-area">

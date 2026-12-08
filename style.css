@@ -311,3 +311,32 @@ a:focus-visible {
   text-decoration-thickness: 2px;
   opacity: 0.75;
 }
+
+/* witness statement */
+.statement { margin-bottom: 32px; }
+
+.hand {
+  font-family: "Nothing You Could Do", cursive;
+  color: #1f2f6b;
+}
+
+.statement-body {
+  border: 1px solid #111;
+  padding: 4px 12px;
+  font-size: 1.05rem;
+  line-height: 2.2em;
+  background-image: linear-gradient(transparent calc(2.2em - 1px), #b9b2a2 calc(2.2em - 1px));
+  background-size: 100% 2.2em;
+  background-origin: content-box;
+  min-height: 9em;
+}
+
+.statement-body p { margin: 0; }
+
+.signature {
+  margin: 16px 0 0;
+  border-bottom: 1px solid #111;
+  max-width: 320px;
+}
+
+.signature .label { min-width: 100px; }
