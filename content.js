@@ -8,31 +8,31 @@ var CONTENT = {
       before: "Subject is an Indian male, ",
       phrase: "former military",
       after: ".",
-      note: "He was a Marine. A bar in Winslow threw him out while he was still in uniform."
+      note: "He was a Marine. A bar in Winslow threw him out while he still had the uniform on. I was twelve, and I thought a uniform meant you belonged ~~everywhere~~ anywhere. He found out it didn't."
     },
     { // p. 80
       before: "Subjects had been ",
       phrase: "consuming alcohol",
       after: ".",
-      note: "They had. Back then it was also against the law for an Indian to buy it."
+      note: "They had been drinking. I won't pretend they weren't. But back then it was against the law for an Indian even to buy it, so the drink was already a crime before anybody did anything."
     },
     { // p. 80
       before: "Subject has a ",
       phrase: "prior arrest",
       after: " by this officer.",
-      note: "Baca put him in jail. Felipe got beaten in there."
+      note: "Baca was the one who put him in jail. Felipe got beaten in there. Nobody wrote ~~that~~ a report about that one."
     },
     { // p. 80
       before: "Officer ",
       phrase: "advised subjects to leave town",
       after: ".",
-      note: "They were looking at movie posters. He called Felipe \"Indio\" and told them to get out for nothing."
+      note: "They were only looking at the movie posters. Baca called him \"Indio\" and told them to get out of town. ~~For~~ For nothing. For standing there."
     },
     { // pp. 79-84
       before: "Subject showed ",
       phrase: "hostility toward the officer",
       after: ".",
-      note: "He said he hated Mexicans. All of them, even though he had once had a Mexican friend. He called Baca the kind of names people call us."
+      note: "He said he hated Mexicans. All of them, even though he once had a Mexican friend. He called Baca the same names people call us. I ~~understood~~ want to say I understood. I didn't. I still don't."
     },
     { // p. 82
       before: "Subjects ",
