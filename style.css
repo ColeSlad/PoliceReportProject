@@ -88,3 +88,45 @@ p { margin: 0 0 1em; }
   padding: 8px 28px;
   cursor: pointer;
 }
+
+/* report header */
+.report h1 {
+  text-align: center;
+  border-bottom: 2px solid #111;
+  padding-bottom: 8px;
+  margin-bottom: 4px;
+}
+
+.report h1:focus { outline: none; }
+
+.case-no {
+  text-align: right;
+  font-size: 0.85rem;
+  margin-bottom: 20px;
+}
+
+.fields {
+  width: 100%;
+  border-collapse: collapse;
+  margin-bottom: 28px;
+}
+
+.fields td {
+  border: 1px solid #111;
+  padding: 4px 8px 8px;
+  vertical-align: top;
+  width: 50%;
+}
+
+.fields .label {
+  display: block;
+  font-size: 0.7rem;
+}
+
+.fields .value { display: block; }
+
+.section-head {
+  border-bottom: 1px solid #111;
+  padding-bottom: 4px;
+  margin-bottom: 16px;
+}
