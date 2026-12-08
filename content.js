@@ -1,6 +1,7 @@
 // All words on the page live here. Edit freely.
 // Each report line: before + [phrase] + after. The phrase is the clickable part.
-// When its note opens, the phrase is crossed out unless the line says strike: false.
+// When its note opens, the phrase is crossed out unless the line says strike: false,
+// and the narrator's rewrite is written in next to it.
 // Page numbers in the comments refer to Men on the Moon (1999).
 
 var CONTENT = {
@@ -8,36 +9,42 @@ var CONTENT = {
     { // p. 80
       before: "Subject is an Indian male, ",
       phrase: "former military",
+      rewrite: "a Marine",
       after: ".",
       note: "He was a Marine. A bar in Winslow threw him out while he still had the uniform on. I was twelve, and I thought a uniform meant you belonged ~~everywhere~~ anywhere. He found out it didn't."
     },
     { // p. 80
       before: "Subjects had been ",
       phrase: "consuming alcohol",
+      rewrite: "drinking, yes",
       after: ".",
       note: "They had been drinking. I won't pretend they weren't. But back then it was against the law for an Indian even to buy it, so the drink was already a crime before anybody did anything."
     },
     { // p. 80
       before: "Subject has a ",
       phrase: "prior arrest",
+      rewrite: "Baca's own prisoner",
       after: " by this officer.",
       note: "Baca was the one who put him in jail. Felipe got beaten in there. Nobody wrote ~~that~~ a report about that one."
     },
     { // p. 80
       before: "Officer ",
       phrase: "advised subjects to leave town",
+      rewrite: "ran them off for nothing",
       after: ".",
       note: "They were only looking at the movie posters. Baca called him \"Indio\" and told them to get out of town. ~~For~~ For nothing. For standing there."
     },
     { // pp. 79-84
       before: "Subject showed ",
       phrase: "hostility toward the officer",
+      rewrite: "hated him, and said so",
       after: ".",
       note: "He said he hated Mexicans. All of them, even though he once had a Mexican friend. He called Baca the same names people call us. I ~~understood~~ want to say I understood. I didn't. I still don't."
     },
     { // p. 82
       before: "Subjects ",
       phrase: "forced the patrol car off the road",
+      rewrite: "true",
       strike: false, // the narrator agrees with this line, so it is not crossed out
       after: ".",
       note: "That part is true. And then they went back, so Felipe could throw a bottle at him. I can't make that one sound like anything but what it was."
@@ -45,24 +52,28 @@ var CONTENT = {
     { // p. 83
       before: "Officer ",
       phrase: "pursued subjects onto the reservation",
+      rewrite: "was led there",
       after: ".",
       note: "They slowed down on purpose so he would see which road they took. He didn't chase them home. ~~They~~ Felipe brought him."
     },
     { // p. 84
       before: "Subjects ",
       phrase: "lay in wait with a rifle",
+      rewrite: "waited. Felipe meant it",
       after: ".",
       note: "Antonio asked if they were only going to scare him. Felipe said no, he was going to shoot him. He couldn't tell me why. ~~Maybe~~ I have been trying to answer that for him ever since."
     },
     { // pp. 85-86
       before: "Officer ",
       phrase: "sustained multiple gunshot wounds",
+      rewrite: "was killed",
       after: ".",
       note: "Baca held up his hand and called him \"compadre.\" They kept shooting. That is the word I can't ~~forget~~ get rid of. Compadre."
     },
     { // p. 79
       before: "Witness statements: ",
       phrase: "none on file",
+      rewrite: "one. See statement",
       after: ".",
       note: "I wasn't there. I was twelve, and he told me. I only have his side. So I wrote it down. ~~It's not~~ It isn't proof. It's what I have."
     }

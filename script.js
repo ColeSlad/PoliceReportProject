@@ -76,6 +76,11 @@
     var keep = document.createElement("span");
     keep.className = "keep";
     keep.appendChild(phrase);
+    var rewrite = document.createElement("span");
+    rewrite.className = "rewrite hand";
+    rewrite.textContent = line.rewrite;
+    rewrite.hidden = true;
+    keep.appendChild(rewrite);
     keep.appendChild(document.createTextNode(line.after.slice(0, cut)));
     text.appendChild(keep);
     text.appendChild(document.createTextNode(line.after.slice(cut)));
@@ -92,6 +97,7 @@
       var open = phrase.getAttribute("aria-expanded") === "true";
       phrase.setAttribute("aria-expanded", open ? "false" : "true");
       note.hidden = open;
+      rewrite.hidden = open;
       update();
     });
 
