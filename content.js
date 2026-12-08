@@ -1,5 +1,6 @@
 // All words on the page live here. Edit freely.
 // Each report line: before + [phrase] + after. The phrase is the clickable part.
+// When its note opens, the phrase is crossed out unless the line says strike: false.
 // Page numbers in the comments refer to Men on the Moon (1999).
 
 var CONTENT = {
@@ -37,6 +38,7 @@ var CONTENT = {
     { // p. 82
       before: "Subjects ",
       phrase: "forced the patrol car off the road",
+      strike: false, // the narrator agrees with this line, so it is not crossed out
       after: ".",
       note: "That part is true. And then they went back, so Felipe could throw a bottle at him. I can't make that one sound like anything but what it was."
     },

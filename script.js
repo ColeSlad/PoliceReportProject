@@ -69,6 +69,7 @@
     phrase.textContent = line.phrase;
     phrase.setAttribute("aria-expanded", "false");
     phrase.setAttribute("aria-controls", "note-" + i);
+    if (line.strike !== false) phrase.classList.add("strike");
     // keep the phrase on the same line as the word or mark right after it
     var cut = line.after.indexOf(" ");
     if (cut === -1) cut = line.after.length;
