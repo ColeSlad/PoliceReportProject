@@ -227,3 +227,26 @@ p { margin: 0 0 1em; }
 }
 
 a { color: #111; }
+
+/* outside page */
+.outside h1 {
+  border-bottom: 2px solid #111;
+  padding-bottom: 8px;
+  margin-bottom: 24px;
+}
+
+.outside h1:focus { outline: none; }
+
+.outside #outside-body { margin-bottom: 32px; }
+
+.sources {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.sources li {
+  padding-left: 2em;
+  text-indent: -2em;
+  margin-bottom: 0.6em;
+}

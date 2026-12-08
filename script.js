@@ -66,6 +66,20 @@
 
   update();
 
+  document.getElementById("outside-title").textContent = CONTENT.outside.title;
+  var outsideBody = document.getElementById("outside-body");
+  CONTENT.outside.paragraphs.forEach(function (text) {
+    var p = document.createElement("p");
+    p.textContent = text;
+    outsideBody.appendChild(p);
+  });
+  var sources = document.getElementById("sources");
+  CONTENT.outside.sources.forEach(function (html) {
+    var li = document.createElement("li");
+    li.innerHTML = html; // allows <i> for titles
+    sources.appendChild(li);
+  });
+
   document.getElementById("open-file").addEventListener("click", function () {
     show(report, "report-title");
   });
