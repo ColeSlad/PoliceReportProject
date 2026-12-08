@@ -79,7 +79,7 @@ var CONTENT = {
       "Then Felipe ran him off the road, threw a bottle at him, led him onto the reservation, and shot him, and kept shooting after Baca called him compadre.",
       "Both halves are true. The report only ~~wanted~~ kept the second one. I am putting the first one in the file ~~too~~ next to it."
     ],
-    "sign": "~~F~~ his friend"
+    "sign": "his friend"
   },
 
   // Appears across the CLOSED stamp once every note is open. (p. 86)

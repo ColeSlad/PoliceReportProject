@@ -322,16 +322,14 @@ a:focus-visible {
 
 .statement-body {
   border: 1px solid #111;
-  padding: 4px 12px;
   font-size: 1.05rem;
-  line-height: 2.2em;
-  background-image: linear-gradient(transparent calc(2.2em - 1px), #b9b2a2 calc(2.2em - 1px));
-  background-size: 100% 2.2em;
-  background-origin: content-box;
-  min-height: 9em;
+  line-height: 1.7;
+  padding: 10px 12px;
 }
 
-.statement-body p { margin: 0; }
+.statement-body p { margin: 0 0 0.6em; }
+
+.statement > .label { display: block; margin-bottom: 2px; }
 
 .signature {
   margin: 16px 0 0;
