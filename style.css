@@ -170,3 +170,7 @@ p { margin: 0 0 1em; }
   cursor: pointer;
   text-align: left;
 }
+
+.note {
+  margin: 0;
+}

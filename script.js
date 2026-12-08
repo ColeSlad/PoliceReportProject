@@ -24,10 +24,26 @@
     phrase.type = "button";
     phrase.className = "phrase";
     phrase.textContent = line.phrase;
+    phrase.setAttribute("aria-expanded", "false");
+    phrase.setAttribute("aria-controls", "note-" + i);
     text.appendChild(phrase);
 
     text.appendChild(document.createTextNode(line.after));
     li.appendChild(text);
+
+    var note = document.createElement("p");
+    note.className = "note";
+    note.id = "note-" + i;
+    note.textContent = line.note;
+    note.hidden = true;
+    li.appendChild(note);
+
+    phrase.addEventListener("click", function () {
+      var open = phrase.getAttribute("aria-expanded") === "true";
+      phrase.setAttribute("aria-expanded", open ? "false" : "true");
+      note.hidden = open;
+    });
+
     list.appendChild(li);
   });
 
