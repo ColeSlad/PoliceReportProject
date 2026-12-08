@@ -72,10 +72,14 @@ var CONTENT = {
   outside: {
     title: "Outside this file",
     paragraphs: [
-      "[Cole writes this]"
+      "Felipe's story belongs to one man, and it ends with another man dead on a reservation road. But the report that closes his case is one page in a much longer file. Native men came home from the Second World War to states that still would not let them vote. Arizona and New Mexico kept Native people from the polls until 1948, when two veterans, Frank Harrison and Miguel Trujillo of Isleta Pueblo, won in court. Until 1953, federal law banned selling liquor to Indians anywhere in the country.",
+      "Laws like these were written about Native people, not by them. They decided who counted as a citizen, who could be served in a bar, and whose version of events went into the record. None of that excuses what Felipe did, and the narrator never says it does. It does explain how a state report can call him hostile without asking why, and why the only witness on file is a twelve-year-old who heard it secondhand. The question Ortiz leaves is not only whether Felipe was guilty. It is who gets to write the file."
     ],
     sources: [
-      "Ortiz, Simon J. \"The Killing of a State Cop.\" <i>Men on the Moon: Collected Short Stories</i>, U of Arizona P, 1999, pp. 79-86."
+      "Ortiz, Simon J. \"The Killing of a State Cop.\" <i>Men on the Moon: Collected Short Stories</i>, U of Arizona P, 1999, pp. 79-86.",
+      "\"Pueblo People Win the Right to Vote, 1948.\" <i>New Mexico History</i>, newmexicohistory.org/?p=1326.",
+      "\"The War after the War: The American Indian Fight for the Vote after WWII.\" <i>The Text Message</i>, National Archives, 12 Nov. 2019, text-message.blogs.archives.gov/2019/11/12/the-war-after-the-war-the-american-indian-fight-for-the-vote-after-wwii.",
+      "An Act to Eliminate Certain Discriminatory Legislation against Indians in the United States. Public Law 83-277, 15 Aug. 1953."
     ]
   }
 };
