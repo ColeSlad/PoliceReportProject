@@ -173,4 +173,11 @@ p { margin: 0 0 1em; }
 
 .note {
   margin: 0;
+  font-family: "Nothing You Could Do", cursive;
+  color: #1f2f6b;
+  font-size: 1rem;
+  line-height: 1.45;
+  border-left: 1px solid #1f2f6b;
+  padding-left: 10px;
+  transform: rotate(-1deg);
 }
