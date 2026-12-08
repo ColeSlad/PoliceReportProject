@@ -145,13 +145,18 @@ p { margin: 0 0 1em; }
 
 .line-text {
   margin: 0;
+  padding-left: 2.8em;
+  text-indent: -2.8em;
 }
 
 .line-text::before {
   content: counter(line) ".";
   display: inline-block;
-  min-width: 2.2em;
+  min-width: 2.8em;
+  text-indent: 0;
 }
+
+.keep { white-space: nowrap; }
 
 .phrase {
   font: inherit;
@@ -164,6 +169,8 @@ p { margin: 0 0 1em; }
   text-underline-offset: 3px;
   cursor: pointer;
   text-align: left;
+  text-indent: 0;
+  white-space: normal;
 }
 
 .note {
@@ -259,7 +266,7 @@ a { color: #111; }
     row-gap: 8px;
   }
 
-  .note { margin-left: 2.2em; }
+  .note { margin-left: 2.8em; }
 
   .fields td {
     display: block;

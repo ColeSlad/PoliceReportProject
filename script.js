@@ -42,9 +42,15 @@
     phrase.textContent = line.phrase;
     phrase.setAttribute("aria-expanded", "false");
     phrase.setAttribute("aria-controls", "note-" + i);
-    text.appendChild(phrase);
-
-    text.appendChild(document.createTextNode(line.after));
+    // keep the phrase on the same line as the word or mark right after it
+    var cut = line.after.indexOf(" ");
+    if (cut === -1) cut = line.after.length;
+    var keep = document.createElement("span");
+    keep.className = "keep";
+    keep.appendChild(phrase);
+    keep.appendChild(document.createTextNode(line.after.slice(0, cut)));
+    text.appendChild(keep);
+    text.appendChild(document.createTextNode(line.after.slice(cut)));
     li.appendChild(text);
 
     var note = document.createElement("p");
