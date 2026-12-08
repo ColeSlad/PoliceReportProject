@@ -344,3 +344,16 @@ a:focus-visible {
   text-decoration-line: underline line-through;
   text-decoration-color: #1f2f6b;
 }
+
+.rewrite {
+  white-space: normal;
+  margin-left: 0.35em;
+  position: relative;
+  top: -0.4em;
+  font-size: 1.05em;
+}
+
+.rewrite::before {
+  content: "^";
+  margin-right: 0.15em;
+}
