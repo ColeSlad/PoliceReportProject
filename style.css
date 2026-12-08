@@ -130,3 +130,43 @@ p { margin: 0 0 1em; }
   padding-bottom: 4px;
   margin-bottom: 16px;
 }
+
+/* report lines */
+.lines {
+  list-style: none;
+  margin: 0 0 32px;
+  padding: 0;
+  counter-reset: line;
+}
+
+.line {
+  display: grid;
+  grid-template-columns: 1fr 190px;
+  column-gap: 20px;
+  border-bottom: 1px solid #b9b2a2;
+  padding: 10px 0;
+  counter-increment: line;
+}
+
+.line-text {
+  margin: 0;
+}
+
+.line-text::before {
+  content: counter(line) ".";
+  display: inline-block;
+  min-width: 2.2em;
+}
+
+.phrase {
+  font: inherit;
+  color: inherit;
+  background: none;
+  border: 0;
+  border-radius: 0;
+  padding: 0;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  cursor: pointer;
+  text-align: left;
+}
