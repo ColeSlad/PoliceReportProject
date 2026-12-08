@@ -250,3 +250,31 @@ a { color: #111; }
   text-indent: -2em;
   margin-bottom: 0.6em;
 }
+
+/* phones */
+@media (max-width: 600px) {
+  body { padding: 12px 8px; font-size: 15px; }
+
+  .paper { padding: 24px 16px; }
+
+  .cover { padding: 32px 0; }
+
+  .line {
+    grid-template-columns: 1fr;
+    row-gap: 8px;
+  }
+
+  .note { margin-left: 2.2em; }
+
+  .fields td {
+    display: block;
+    width: 100%;
+    border-bottom: 0;
+  }
+
+  .fields tr:last-child td:last-child { border-bottom: 1px solid #111; }
+
+  .stamp { font-size: 1.8rem; padding: 4px 18px; }
+
+  .final-line { font-size: 1.15rem; }
+}
