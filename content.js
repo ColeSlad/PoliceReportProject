@@ -104,7 +104,11 @@ var CONTENT = {
   about: {
     title: "About this file",
     paragraphs: [
-      "[write here]"
+      "This file starts with a form because a form is how a state remembers people. It has boxes for a name, a place, and a charge. It has no box for why. Every typed line in the report is accurate in the narrow way reports are accurate. Felipe was former military. He had been drinking. He did lie in wait with a rifle. Each line is true, and each one leaves out the part that would make you ask a question.",
+      "The handwriting belongs to the narrator of Ortiz's story, who heard all of this from Felipe when he was twelve. He is not a neutral witness, and he says so: he only has Felipe's side. That is why his notes cut both ways. Some fill in what the report left out: the uniform that didn't get him served, the jail where he was beaten, the movie posters he was run off for looking at. Others refuse to soften what Felipe did: the bottle, the road he led Baca down, the shooting that kept going. You have to open every note to close the file, because the story only makes sense with both halves in it.",
+      "The center of the story is one word. A report can record that an officer sustained multiple gunshot wounds. It cannot record that he held up his hand and called the man shooting him \"compadre,\" a word for chosen family, after calling that same man \"Indio\" in town. That is why the word is written over the form instead of inside it. It is the one thing in the story the state has no place for.",
+      "Stories like Felipe's usually get told one of two ways: as a crime, or as a tragedy that explains the crime away. Both are easier than the truth. The harder version is that Felipe was wronged and also chose to kill. Baca was cruel, and at the end he was also human. Both men lived under laws neither of them wrote, in a place where the state decided who could vote, who could buy a drink, and whose account went into the record.",
+      "The narrator's parents told him to forget it. He didn't. The witness statement he fills in is a small answer to a file that says there were no witnesses: a version of the story kept by the people it happened to. Keeping it, both halves of it, is the only kind of justice this file can offer."
     ]
   },
 
