@@ -100,6 +100,14 @@ var CONTENT = {
   // Appears across the CLOSED stamp once every note is open. (p. 86)
   finalLine: "My parents told me to forget it. I still pray for him.",
 
+  // Longer explanation at the end of the Outside page, before the sources.
+  about: {
+    title: "About this file",
+    paragraphs: [
+      "[write here]"
+    ]
+  },
+
   outside: {
     title: "Outside this file",
     paragraphs: [

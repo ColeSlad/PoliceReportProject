@@ -375,3 +375,6 @@ a:focus-visible {
   content: "^";
   margin-right: 0.15em;
 }
+
+/* about section */
+.about { margin: 8px 0 32px; }

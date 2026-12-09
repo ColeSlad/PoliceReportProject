@@ -123,6 +123,13 @@
     p.textContent = text;
     outsideBody.appendChild(p);
   });
+  document.getElementById("about-title").textContent = CONTENT.about.title;
+  var aboutBody = document.getElementById("about-body");
+  CONTENT.about.paragraphs.forEach(function (text) {
+    var p = document.createElement("p");
+    p.textContent = text;
+    aboutBody.appendChild(p);
+  });
   var sources = document.getElementById("sources");
   CONTENT.outside.sources.forEach(function (html) {
     var li = document.createElement("li");
