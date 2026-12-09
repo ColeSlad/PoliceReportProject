@@ -136,8 +136,8 @@ p { margin: 0 0 1em; }
 
 .line {
   display: grid;
-  grid-template-columns: 1fr 190px;
-  column-gap: 20px;
+  grid-template-columns: 1fr 176px;
+  column-gap: 16px;
   border-bottom: 1px solid #b9b2a2;
   padding: 10px 0;
   counter-increment: line;
