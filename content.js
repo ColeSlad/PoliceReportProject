@@ -32,14 +32,14 @@ var CONTENT = {
       phrase: "advised subjects to leave town",
       rewrite: "ran them off for nothing",
       after: ".",
-      note: "They were only looking at the movie posters. Baca called him \"Indio\" and told them to get out of town. ~~For~~ For nothing. For standing there."
+      note: "They were only looking at the movie posters. Baca called him \"Indio\" and told them to get out of town. ~~For~~ For nothing. Keep that word in mind. It is not the last thing Baca called him."
     },
     { // pp. 79-84
       before: "Subject showed ",
       phrase: "hostility toward the officer",
       rewrite: "hated him, and said so",
       after: ".",
-      note: "He said he hated Mexicans. All of them, even though he once had a Mexican friend. He called Baca the same names people call us. I ~~understood~~ want to say I understood. I didn't. I still don't."
+      note: "He said he hated Mexicans. All of them, even though he once had a Mexican friend. I think about that friend a lot. He called Baca the same names people call us. I ~~understood~~ want to say I understood. I didn't."
     },
     { // p. 82
       before: "Subjects ",
@@ -68,7 +68,7 @@ var CONTENT = {
       phrase: "sustained multiple gunshot wounds",
       rewrite: "was killed",
       after: ".",
-      note: "Baca held up his hand and called him \"compadre.\" They kept shooting. That is the word I can't ~~forget~~ get rid of. Compadre."
+      note: "Baca held up his hand and called him \"compadre.\" In town it was Indio. On the road, at the end, it was compadre. They kept shooting. I have never ~~known~~ been able to decide if he meant it, or if it was just the last word he had."
     },
     { // p. 79
       before: "Witness statements: ",
