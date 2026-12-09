@@ -253,6 +253,16 @@ a { color: #111; }
   margin-bottom: 0.6em;
 }
 
+/* the one word the report can't hold */
+.big-word {
+  grid-column: 1 / -1;
+  margin: 8px -32px 0;
+  font-size: 4.5rem;
+  line-height: 1.1;
+  text-align: center;
+  transform: rotate(-4deg);
+}
+
 /* phones */
 @media (max-width: 600px) {
   body { padding: 12px 8px; font-size: 14px; }
@@ -281,6 +291,8 @@ a { color: #111; }
   .stamp { font-size: 1.8rem; padding: 4px 18px; }
 
   .final-line { font-size: 1.15rem; }
+
+  .big-word { font-size: 3rem; margin: 8px -8px 0; }
 }
 
 /* footer */
