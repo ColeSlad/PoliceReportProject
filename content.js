@@ -91,7 +91,8 @@ var CONTENT = {
       "Felipe told me all of it, so this is his side, and I know that.",
       "He was a Marine and they threw him out of a bar anyway. Baca had locked him up before, and he got beaten in there. Baca ran them out of town for looking at movie posters.",
       "Then Felipe ran him off the road, threw a bottle at him, led him onto the reservation, and shot him, and kept shooting after Baca called him compadre.",
-      "Both halves are true. The report only ~~wanted~~ kept the second one. I am putting the first one in the file ~~too~~ next to it."
+      "Both halves are true. The report only ~~wanted~~ kept the second one. I am putting the first one in the file ~~too~~ next to it.",
+    "Baca called him Indio in town and compadre on the road. One word put him outside. The other tried to bring him in, and it came too late. I don't know which one Baca meant. I think Felipe couldn't ~~hear~~ believe the second one after the first."
     ],
     "sign": "his friend"
   },
