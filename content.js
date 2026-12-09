@@ -66,6 +66,7 @@ var CONTENT = {
     { // pp. 85-86
       before: "Officer ",
       phrase: "sustained multiple gunshot wounds",
+      word: "compadre", // written large across the page when this note opens
       rewrite: "was killed",
       after: ".",
       note: "Baca held up his hand and called him \"compadre.\" In town it was Indio. On the road, at the end, it was compadre. They kept shooting. I have never ~~known~~ been able to decide if he meant it, or if it was just the last word he had."

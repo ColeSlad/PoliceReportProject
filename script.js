@@ -93,11 +93,21 @@
     note.hidden = true;
     li.appendChild(note);
 
+    var word = null;
+    if (line.word) {
+      word = document.createElement("p");
+      word.className = "big-word hand";
+      word.textContent = line.word;
+      word.hidden = true;
+      li.appendChild(word);
+    }
+
     phrase.addEventListener("click", function () {
       var open = phrase.getAttribute("aria-expanded") === "true";
       phrase.setAttribute("aria-expanded", open ? "false" : "true");
       note.hidden = open;
       rewrite.hidden = open;
+      if (word) word.hidden = open;
       update();
     });
 
